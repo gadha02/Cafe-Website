@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Urban Bean</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    
+    body {
+  font-family: Arial, sans-serif;
+  background-color: #d8b234;
+  overflow-x: hidden; /* prevents side scroll */
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Navbar hover effect */
+.nav-link-custom {
+  color: white;
+  transition: color 0.3s ease;
+}
+
+.nav-link-custom:hover {
+  color: #ffc107;
+}
+
+/* Hero */
+.hero {
+  background: url('donut.jpg') no-repeat center;
+  background-size: cover;
+  color: white;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px; /* prevents edge overflow */
+}
+
+
+/* Product images */
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  background: #2c2c2c;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-title {
+  font-family: "Lucida Calligraphy", cursive;
+  font-weight: bold;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+}
+
+.hero-title .bean {
+  color: #fbc029;
+}
+
+.hero-subtitle {
+  font-family: "Freestyle Script", cursive;
+  letter-spacing: 3px;
+  word-spacing: 6px; 
+  font-size: 1.5rem;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  margin-top: -60px;
+  padding-top: 0;
+  background: #d8b234;
+}
+
+.about-shape {
+  background: #f5e6c4;
+  width: 100%;
+  padding: 80px 60px 140px;
+
+  border-bottom-left-radius: 70% 200px;
+  border-bottom-right-radius: 70% 200px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-image img {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.about-text h2 {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* ========================= */
+/* 🔥 MOBILE RESPONSIVE FIX */
+/* ========================= */
+@media (max-width: 768px) {
+
+  .hero {
+    height: auto;
+    padding: 80px 20px;
+  }
+
+.hero-title {
+  font-family: "Lucida Calligraphy", cursive;
+  font-weight: bold;
+  font-size: clamp(3rem, 8vw, 6.5rem);
+}
+.hero-subtitle {
+  font-family: "Freestyle Script", cursive;
+  letter-spacing: 2px;
+  font-size: clamp(1.2rem, 2.5vw, 2rem);
+}
+
+  /* FIX ABOUT LAYOUT */
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .about-shape {
+    padding: 50px 20px 100px;
+    border-bottom-left-radius: 60% 120px;
+    border-bottom-right-radius: 60% 120px;
+  }
+
+  .about-image img {
+    width: 220px;
+    height: 220px;
+  }
+
+  .about-text {
+    max-width: 100%;
+  }
+
+  .about-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+  }
+}
+  </style>
+</head>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid ps-3">
+
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="logo.jpeg" alt="Logo" width="40" height="40" class="me-2">
+      The Urban Bean
+    </a>
+
+    <!-- Right links -->
+    <div class="ms-auto me-3">
+      <a href="#products" class="nav-link-custom me-4 text-decoration-none">Menu</a>
+      <a href="#contact" class="nav-link-custom text-decoration-none">Contact Us</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1 class="hero-title">
+      The Urban <span class="bean">Bean</span>
+    </h1>
+
+    <p class="hero-subtitle">
+      The perfect blend of freshness
+    </p>
+
+    <a href="#products" class="btn btn-warning">Shop Now</a>
+  </div>
+</section>
+
+
+
+<section class="about-section">
+  <div class="about-shape">
+
+    <div class="about-content">
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24" alt="Cafe">
+      </div>
+
+      <div class="about-text">
+        <h2>About The Urban Bean</h2>
+        <p>
+          At The Urban Bean, coffee is more than just a beverage — it’s an experience crafted with passion and precision. 
+          Nestled in a warm and inviting atmosphere, our café brings together rich aromas, carefully selected beans, and 
+          a dedication to quality that you can taste in every cup. Whether you're starting your morning with a bold espresso 
+          or unwinding with a creamy latte, we create a space where comfort meets craftsmanship.
+        </p>
+        <p>
+          Our menu is thoughtfully curated to offer a balance of classic favorites and modern delights, complemented by 
+          freshly baked treats and desserts. Every detail, from the ambiance to the presentation, is designed to give you 
+          a relaxing escape from the everyday rush — a place where conversations flow as smoothly as our coffee.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Our Menu</h2>
+    <!-- ================= BEVERAGES ================= -->
+    <h4 class="mb-3">Beverages</h4>
+    <div class="row g-4">
+
+      <!-- Visible -->
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" class="card-img-top">
+          <div class="card-body"><h5>Espresso</h5><p class="text-muted small">Strong, rich coffee shot with bold flavor</p><p>₹120</p></div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://images.unsplash.com/photo-1577805947697-89e18249d767" class="card-img-top">
+          <div class="card-body"><h5>Milkshake</h5><p class="text-muted small">Creamy chilled drink blended with milk and flavors</p><p>₹180</p></div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card product-card">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735" class="card-img-top">
+          <div class="card-body"><h5>Cold Coffee</h5><p class="text-muted small">Refreshing iced coffee with smooth sweetness</p><p>₹150</p></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Hidden -->
+    <div class="collapse mt-3" id="bevMore">
+      <div class="row g-4">
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1592663527359-cf6642f54cff?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGxhdHRlfGVufDB8fDB8fHww"><div class="card-body"><h5>Latte</h5><p class="text-muted small">Smooth espresso with steamed milk and light foam</p><p>₹170</p></div></div></div>
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1727726672422-0fff852450f9?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"><div class="card-body"><h5>Macha</h5><p class="text-muted small">Smooth green tea with a rich, earthy flavor</p><p>₹180</p></div></div></div>
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187"><div class="card-body"><h5>Iced Tea</h5><p class="text-muted small">Cool and refreshing tea served over ice</p><p>₹190</p></div></div></div>
+
+
+      </div>
+    </div>
+
+<button id="bevBtn" class="btn btn-outline-dark mt-3"
+        data-bs-toggle="collapse" data-bs-target="#bevMore">
+  ▼ View More
+</button>
+
+    <!-- ================= CAKES ================= -->
+    <h4 class="mt-5 mb-3">Cakes</h4>
+    <div class="row g-4">
+
+      <div class="col-md-4"><div class="card product-card"><img src="https://plus.unsplash.com/premium_photo-1713447395823-2e0b40b75a89?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmVkJTIwdmVsdmV0JTIwY2FrZXxlbnwwfHwwfHx8MA%3D%3D"><div class="card-body"><h5>Red Velvet</h5><p class="text-muted small">Soft cake with mild cocoa and creamy frosting</p><p>₹900</p></div></div></div>
+
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1508736375612-66c03035c629?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZnJ1aXQlMjBjYWtlfGVufDB8fDB8fHww"><div class="card-body"><h5>Fruit Cake</h5><p class="text-muted small">Moist cake loaded with fresh fruits and flavor</p><p>₹560</p></div></div></div>
+
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1639744093694-4225490cf1d1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGljZWNyZWFtJTIwY2FrZXxlbnwwfHwwfHx8MA%3D%3D"><div class="card-body"><h5>Ice Cream Cake</h5><p class="text-muted small">Frozen dessert layered with cake and ice cream</p><p>₹700</p></div></div></div>
+
+    </div>
+
+    <div class="collapse mt-3" id="cakeMore">
+      <div class="row g-4">
+
+        <div class="col-md-4"><div class="card product-card"><img src="images (1).jpeg"><div class="card-body"><h5>Chocolate Cake</h5><p class="text-muted small">Rich and moist cake with deep chocolate flavor</p><p>₹450</p></div></div></div>
+
+       <div class="col-md-4"><div class="card product-card"><img src="images (5).jpeg"><div class="card-body"><h5>Strawberry Chiffon Cake</h5><p class="text-muted small">Light, airy cake with fresh strawberry taste</p><p>₹499</p></div></div></div>
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1628505048571-327399c9324c?q=80&w=829&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"><div class="card-body"><h5>Pineapple Cake</h5><p class="text-muted small">Soft cake infused with sweet pineapple flavor</p><p>₹440</p></div></div></div>
+
+
+      </div>
+    </div>
+
+  <button id="cakeBtn" class="btn btn-outline-dark mt-3"
+        data-bs-toggle="collapse" data-bs-target="#cakeMore">
+  ▼ View More
+</button>
+
+    <!-- ================= DESSERTS ================= -->
+    <h4 class="mt-5 mb-3">Desserts</h4>
+    <div class="row g-4">
+
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZG9udXRzfGVufDB8fDB8fHww"><div class="card-body"><h5>Donuts</h5><p class="text-muted small">Soft fried dough with sweet glaze topping</p><p>₹80</p></div></div></div>
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c"><div class="card-body"><h5>Brownie</h5><p class="text-muted small">Dense chocolate dessert with fudgy texture</p><p>₹60</p></div></div></div>
+
+      <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8Y3VwJTIwY2FrZXxlbnwwfHwwfHx8MA%3D%3D"><div class="card-body"><h5>Cup Cakes</h5><p class="text-muted small">Mini cakes topped with creamy frosting</p><p>₹60</p></div></div></div>
+
+    </div>
+
+    <div class="collapse mt-3" id="dessertMore">
+      <div class="row g-4">
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1634560604992-7784a29bc419?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"><div class="card-body"><h5>Macaron</h5><p class="text-muted small">Light almond cookies with creamy filling</p><p>₹70</p></div></div></div>
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1576506295286-5cda18df43e7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGljZSUyMGNyZWFtfGVufDB8fDB8fHww"><div class="card-body"><h5>Ice Cream</h5><p class="text-muted small">Cold creamy dessert in various flavors</p><p>₹90</p></div></div></div>
+
+        <div class="col-md-4"><div class="card product-card"><img src="https://images.unsplash.com/photo-1567608286687-394db5f7520a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8VGlyYW1pc3V8ZW58MHx8MHx8fDA%3D"><div class="card-body"><h5>Tiramisu</h5><p class="text-muted small">Coffee-flavored dessert with creamy layers</p><p>₹160</p></div></div></div>
+
+
+      </div>
+    </div>
+
+    <button id="dessertBtn" class="btn btn-outline-dark mt-3"
+        data-bs-toggle="collapse" data-bs-target="#dessertMore">
+  ▼ View More
+</button>
+
+  </div>
+</section>
+<!-- CONTACT -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <div class="row">
+      <div class="col-md-6">
+        <p>Welcome to The Urban Bean. We serve freshly brewed coffee and delicious cakes.</p>
+        <p><strong>Address:</strong> Kochi, Kerala</p>
+      </div>
+
+      <div class="col-md-6">
+        <form>
+          <input type="text" class="form-control mb-2" placeholder="Name" required>
+          <input type="email" class="form-control mb-2" placeholder="Email" required>
+          <textarea class="form-control mb-2" placeholder="Message"></textarea>
+          <button class="btn btn-dark w-100">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 The Urban Bean</p>
+</footer>
+
+
+<script>
+  function setupToggle(buttonId, collapseId) {
+    const btn = document.getElementById(buttonId);
+    const collapseEl = document.getElementById(collapseId);
+
+    collapseEl.addEventListener('shown.bs.collapse', function () {
+      btn.innerHTML = '▲ View Less';
+    });
+
+    collapseEl.addEventListener('hidden.bs.collapse', function () {
+      btn.innerHTML = '▼ View More';
+    });
+  }
+
+  setupToggle('bevBtn', 'bevMore');
+  setupToggle('cakeBtn', 'cakeMore');
+  setupToggle('dessertBtn', 'dessertMore');
+</script>
+</body>
+</html>
